@@ -1,0 +1,27 @@
+﻿# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Data & secrets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+kaggle.json
+.env
+
+# Experiment tracking & saved artifacts
+mlruns/
+mlartifacts/
+models/
+*.npz
+*.pkl
+*.joblib
+
+# OS / editor
+.DS_Store
+Thumbs.db
